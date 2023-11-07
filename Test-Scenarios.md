@@ -1,4 +1,3 @@
-## Pozytywne scenariusze testowe
 ### Wyświetlanie listy wydarzeń
 #### 1. Warunek: Istnieją wydarzenia dostępne dla użytkownika
 1. Użytkownik wybiera w menu przycisk wydarzenia
@@ -55,7 +54,7 @@
 2. System wyświetla ekran podsumowania opłaty
 3. Użytkownik wybiera metodę płatności i dane płatności
 4. Użytkownik naciska przycisk płatność
-5. System wyświetla komunikat o niepowodzeniu płatności, środku użytkownika nie są ściągane z jego konta, użytkownik nie zostaje zapisany na wydarzenie
+5. System wyświetla komunikat o niepowodzeniu płatności, użytkownik nie pojawia się na liście uczestników
 6. System wyświetla ekran podsumowania płatności
 
 #### 2. Warunek: Powodzenie płatności
@@ -63,7 +62,7 @@
 2. System wyświetla ekran podsumowania opłaty
 3. Użytkownik wybiera metodę płatności i dane płatności
 4. Użytkownik naciska przycisk płatność
-5. System wyświetla komunikat o pomyślnym zakończeniu płatności, środki zostają pobrane z konta użytkownika, użytkownik zostaje pomyślnie zapisany na wydarzenie
+5. System wyświetla komunikat o pomyślnym zakończeniu płatności, użytkownik pojawia się na liście uczestników
 6. System wyświetla listę wydarzeń
 
 ### Dołączenie do rozgrywki
