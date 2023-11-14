@@ -73,15 +73,7 @@ Klasa: Rycerz<br>
 6. System wyświetla listę wydarzeń spełniających kryteria filtrowania: wydarzenie 1 i 2
 
 ### Zapis na wydarzenie
-#### 1. Przypadek: Użytkownik niezalogowany
-1. Użytkownik wybiera w menu przycisk wydarzenia
-2. System wyświetla na ekranie listę dostępnych wydarzeń
-3. Użytkownik wybiera wydarzenie 1
-4. Użytkownik klika przycisk zapisz się na wydarzenie
-5. System pokazuje komunikat o konieczności zalogowania
-6. Użytkownik klika przycisk ok i wraca do listy wydarzeń
-
-#### 2. Przypadek: Użytkownik zalogowany; Brak wolnych miejsc na wydarzenie
+#### 1. Przypadek: Brak wolnych miejsc na wydarzenie
 1. Użytkownik wybiera w menu przycisk wydarzenia
 2. System wyświetla na ekranie listę dostępnych wydarzeń
 3. Użytkownik wybiera wydarzenie 5
@@ -90,7 +82,7 @@ Klasa: Rycerz<br>
 6. Użytkownik wybiera przycisk ok
 7. System zamyka komunikat i powraca do ekranu listy wydarzeń
 
-#### 3. Przypadek: Użytkownik zalogowany; Dostępne miejsca na wydarzenia; Niepowodzenie płatności (należy zmockować odpowiedź systemu płatności)
+#### 2. Przypadek: Dostępne miejsca na wydarzenia; Niepowodzenie płatności (należy zmockować odpowiedź systemu płatności)
 1. Użytkownik wybiera w menu przycisk wydarzenia
 2. System wyświetla na ekranie listę dostępnych wydarzeń
 3. Użytkownik wybiera wydarzenie 1
@@ -101,7 +93,7 @@ Klasa: Rycerz<br>
 8. System wyświetla komunikat o niepowodzeniu płatności
 9. System wyświetla ekran z podsumowaniem płatności
 
-#### 4. Przypadek: Użytkownik zalogowany; Dostępne miejsca na wydarzenie; Powodzenie płatności
+#### 3. Przypadek: Dostępne miejsca na wydarzenie; Powodzenie płatności
 1. Użytkownik wybiera w menu przycisk wydarzenia
 2. System wyświetla na ekranie listę dostępnych wydarzeń
 3. Użytkownik wybiera wydarzenie 1
