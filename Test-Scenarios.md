@@ -82,11 +82,11 @@ Klasa: Rycerz<br>
 6. Użytkownik wybiera przycisk ok
 7. System zamyka komunikat i powraca do ekranu listy wydarzeń
 
-#### 2. Przypadek: Dostępne miejsca na wydarzenia; Niepowodzenie płatności (należy zmockować odpowiedź systemu płatności)
+#### 2. Przypadek: Dostępne miejsca na wydarzenia; Niepowodzenie płatności (BLIK jest zmockowany aby nie działał na tę chwilę)
 1. Użytkownik wybiera w menu przycisk wydarzenia
 2. System wyświetla na ekranie listę dostępnych wydarzeń
 3. Użytkownik wybiera wydarzenie 1
-4. Użytkownik klika przycisk zapisz na wydarzenie, wybiera metodę płatności
+4. Użytkownik klika przycisk zapisz na wydarzenie, wybiera metodę płatności BLIK
 5. Użytkownik klika przycisk zapłać
 6. System wyświetla ekran z podsumowaniem opłaty
 7. Użytkownik naciska przycisk zapłać
@@ -97,7 +97,7 @@ Klasa: Rycerz<br>
 1. Użytkownik wybiera w menu przycisk wydarzenia
 2. System wyświetla na ekranie listę dostępnych wydarzeń
 3. Użytkownik wybiera wydarzenie 1
-4. Użytkownik klika przycisk zapisz na wydarzenie, wybiera metodę płatności
+4. Użytkownik klika przycisk zapisz na wydarzenie, wybiera metodę płatności (inną niż BLIK)
 5. Użytkownik klika przycisk zapłać
 6. System wyświetla ekran z podsumowaniem opłaty
 7. Użytkownik naciska przycisk zapłać
