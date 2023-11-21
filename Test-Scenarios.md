@@ -101,6 +101,7 @@ id	user_id	character_id	play_id	[rank]<br>
 2. System wyświetla na ekranie listę dostępnych wydarzeń
 3. Użytkownik wybiera wydarzenie 3
 4. Użytkownik klika przycisk zapisz na wydarzenie, wybiera metodę płatności (inną niż BLIK)
+13. W bazie danych zostaje zarejestrowana płatność (widoczna w tabeli payment)
 5. Użytkownik klika przycisk zapłać
 8. System wyświetla komunikat o pomyślnym zakończeniu płatności
 11. Użytkownik wybiera przycisk ok
