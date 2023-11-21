@@ -1,5 +1,5 @@
 ## Przykładowe dane:
-####Game<br>
+#### Game<br>
 
 id	description	author	max_players	estimated_time	difficulty<br>
 1	Board Game 1	Author A	4	1 hour	Medium<br>
@@ -17,7 +17,7 @@ Meetup 3	5.0	2023-11-20 19:30:00.000	2023-11-20 21:30:00.000	Active	2<br>
 Convention 4	15.99	2023-11-25 10:00:00.000	2023-11-25 18:00:00.000	Active	4<br>
 Party 5	8.5	2023-12-01 20:00:00.000	2023-12-01 23:00:00.000	Inactive	5<br>
 
-####Play<br>
+#### Play<br>
 
 id	event_id	number_of_players<br>
 1	1	4<br>
