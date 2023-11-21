@@ -1,46 +1,64 @@
 ## Przykładowe dane:
-#### Wydarzenia
+####Game<br>
 
-Nazwa wydarzenia: Wydarzenie 1<br>
-Nazwa gry: Gra<br>
-Data: (data uruchomienia frontendu)<br>
-Godzina: (czas uruchomienia frontendu)<br>
-Liczba uczestników: 12/33<br>
-Cena: 13 zł<br>
+id	description	author	max_players	estimated_time	difficulty<br>
+1	Board Game 1	Author A	4	1 hour	Medium<br>
+2	Card Game 2	Author B	10	30 minutes	Easy<br>
+3	Strategy Game 3	Author C	3	2 hours	Hard<br>
+4	Role-playing Game 4	Author D	8	3 hours	Medium<br>
+5	Party Game 5	Author E	10	45 minutes	Easy<br>
 
-Nazwa wydarzenia: Wydarzenie 2<br>
-Nazwa gry: Gra 2<br>
-Data: (data uruchomienia frontendu)<br>
-Godzina: (czas uruchomienia frontendu)<br>
-Liczba uczestników: 12/88<br>
-Cena: 55 zł<br>
+#### Event<br>
 
-Nazwa wydarzenia: Wydarzenie 3<br>
-Nazwa gry: Gra 2<br>
-Data: (data uruchomienia frontendu)<br>
-Godzina: (czas uruchomienia frontendu)<br>
-Liczba uczestników: 33/88<br>
-Cena: 101 zł<br>
+name price start_time end_time status game_id<br>
+Game Night 1	10.99	2023-11-12 18:00:00.000	2023-11-25 22:00:00.000	Active	1<br>
+Tournament 2	25.5	2023-11-15 14:00:00.000	2023-11-15 18:00:00.000	Inactive	3<br>
+Meetup 3	5.0	2023-11-20 19:30:00.000	2023-11-20 21:30:00.000	Active	2<br>
+Convention 4	15.99	2023-11-25 10:00:00.000	2023-11-25 18:00:00.000	Active	4<br>
+Party 5	8.5	2023-12-01 20:00:00.000	2023-12-01 23:00:00.000	Inactive	5<br>
 
-Nazwa wydarzenia: Wydarzenie 4<br>
-Nazwa gry: Gra 2<br>
-Data: (data uruchomienia frontendu)<br>
-Godzina: (czas uruchomienia frontendu)<br>
-Liczba uczestników: 33/88<br>
-Cena: 101 zł<br>
+####Play<br>
 
-Nazwa wydarzenia: Wydarzenie 5<br>
-Nazwa gry: Gra 2<br>
-Data: (data uruchomienia frontendu)<br>
-Godzina: (czas uruchomienia frontendu)<br>
-Liczba uczestników: 88/88<br>
-Cena: 101 zł<br>
+id	event_id	number_of_players<br>
+1	1	4<br>
+2	2	6<br>
+3	3	3<br>
+4	4	8<br>
+5	5	10<br>
+#### Character<br>
 
-#### Gracz
+id	name	description	game_id<br>
+1	Warrior	A strong and skilled fighter	1<br>
+2	Wizard	A master of magic and spells	4<br>
+3	Thief	Stealthy and cunning	3<br>
+4	Knight	Loyal and heavily armored	2<br>
+5	Sorcerer	Harnesses the power of the elements	5<br>
 
-Nazwa gracza: Jan Kowalski<br>
-Ranga: 5<br>
-Klasa: Rycerz<br>
+#### Enroll<br>
+
+id user_id event_id payment_id payment_status<br>
+1	1	1	101	Paid<br>
+2	2	3	102	Pending<br>
+3	3	2	103	Paid<br>
+4	4	4	104	Pending<br>
+5	5	5	105	Paid<br>
+
+#### User<br>
+id	name	surname	nickname	password	email<br>
+1	John	Doe	johnny	password123	john.doe@example.com<br>
+2	Jane	Smith	janesmith	pass456	jane.smith@example.com<br>
+3	Alice	Johnson	alicej	qwerty789	alice.j@example.com<br>
+4	Bob	Williams	bobby	secret321	bob.w@example.com<br>
+5	Charlie	Brown	charlieb	p@ssword	charlie.b@example.com<br>
+
+#### Player<br>
+
+id	user_id	character_id	play_id	[rank]<br>
+1	1	1	2<br>
+2	2	2	3<br>
+3	3	1	1<br>
+4	4	3	4<br>
+5	5	2	5<br>
 
 ## Scenariusze testów
 ### Wyświetlanie listy wydarzeń
