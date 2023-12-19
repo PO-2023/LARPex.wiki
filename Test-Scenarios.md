@@ -102,7 +102,7 @@ Lion Shield | 1
 
 ### Skanuj kod QR
 #### 1. Warunek: użytkownik znajduje się w panelu rozgrywki
-#### 1. Przypadek: kod QR dodający jeden egzemplarz przedmiotu
+#### 1. Przypadek: kod QR dodający wiele egzemplarzy przedmiotu
 1. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
 2. System wyświetla ekwipunek gracza
 "
