@@ -86,7 +86,7 @@ Lion Shield | 1
 
 ### Skanuj kod QR
 #### 1. Warunek: użytkownik znajduje się w panelu rozgrywki
-#### 1. Przypadek: kod QR dodający przedmiot
+#### 1. Przypadek: kod QR dodający pojedyńczy egzemplarz przedmiotu
 1. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
 2. System wyświetla ekwipunek gracza
 "
@@ -98,7 +98,7 @@ Lion Shield | 1
 3. Użytkownik skanuje kod QR qr_2
 4. System wyświetla komunikat o dodaniu przedmiotu "Dzida laserowa"
 5. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
-6. System wyświetla ekwipunek gracza w który widoczny jest nowo dodany przedmiot w ilości 2
+6. System wyświetla ekwipunek gracza w który widoczny jest nowo dodany przedmiot w ilości 1
 
 ### Skanuj kod QR
 #### 1. Warunek: użytkownik znajduje się w panelu rozgrywki
