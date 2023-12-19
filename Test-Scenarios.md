@@ -1,47 +1,42 @@
 ## Przykładowe dane:
-#### Game<br>
+#### Item<br>
 
-id	description	author	max_players	estimated_time	difficulty<br>
-1	Board Game 1	Author A	4	1 hour	Medium<br>
-2	Card Game 2	Author B	10	30 minutes	Easy<br>
-3	Strategy Game 3	Author C	3	2 hours	Hard<br>
-4	Role-playing Game 4	Author D	8	3 hours	Medium<br>
-5	Party Game 5	Author E	10	45 minutes	Easy<br>
+id	name	[type]	description	picture_url	weight
+1	Dzida laserowa	Spear	Pyk pyk z dzidy laserowej	https://img1.cgtrader.com/items/105961/8feeac6974/large/laser-lance-dzida-laserowa-3d-model-stl-sldprt-sldasm-slddrw.jpg	10.0<br>
+2	Lion Shield	Shield	Pretty strong	https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjIoNaHMtDZvYQurIRIaf0OhG7ZXeIGpBdbQ&usqp=CAU	20.0<br>
+3	Powerful stick of darkness	Sword	Really powerful stick	https://openseauserdata.com/files/4ca73a620612849a89b5794ad40ca8b0.png	5.0<br>
+4	Helmet of justice	Helmet	It's better than hat	https://dinopixel.com/preload/0622/diamond-helmet.png	7.0<br>
+5	Ducat	Money	Money	https://www.google.com/search?q=coin&tbm=isch&hl=pl&tbs=ic:trans&sa=X&ved=0CAMQpwVqFwoTCPCA8oi0m4MDFQAAAAAdAAAAABAC&biw=1903&bih=933#imgrc=NzgA9-Ysy3QblM	0.01<br>
 
 #### Event<br>
 
-name price start_time end_time status game_id<br>
-Game Night 1	10.99	2023-11-12 18:00:00.000	2023-11-25 22:00:00.000	Active	1<br>
-Tournament 2	25.5	2023-11-15 14:00:00.000	2023-11-15 18:00:00.000	Inactive	3<br>
-Meetup 3	5.0	2023-11-20 19:30:00.000	2023-11-20 21:30:00.000	Active	2<br>
-Convention 4	15.99	2023-11-25 10:00:00.000	2023-11-25 18:00:00.000	Active	4<br>
-Party 5	8.5	2023-12-01 20:00:00.000	2023-12-01 23:00:00.000	Inactive	5<br>
+id	[size]<br>
+1	140<br>
+2	200<br>
+3	110<br>
+4	320<br>
 
-#### Play<br>
+#### Door<br>
 
-id	event_id	number_of_players<br>
-1	1	4<br>
-2	2	6<br>
-3	3	3<br>
-4	4	8<br>
-5	5	10<br>
-#### Character<br>
+id	status<br>
+1	closed<br>
+2	closed<br>
+3	open<br>
+4	closed<br>
 
-id	name	description	game_id<br>
-1	Warrior	A strong and skilled fighter	1<br>
-2	Wizard	A master of magic and spells	4<br>
-3	Thief	Stealthy and cunning	3<br>
-4	Knight	Loyal and heavily armored	2<br>
-5	Sorcerer	Harnesses the power of the elements	5<br>
 
-#### Enroll<br>
-
-id user_id event_id payment_id payment_status<br>
-1	1	1	101	Paid<br>
-2	2	3	102	Pending<br>
-3	3	2	103	Paid<br>
-4	4	4	104	Pending<br>
-5	5	5	105	Paid<br>
+#### Equipment_item<br>
+id	equipment_id	quantity	item_id<br>
+1	1	1	1<br>
+3	2	1	1<br>
+5	1	4	1<br>
+6	1	3	1<br>
+7	2	2	1<br>
+8	2	2	1<br>
+9	3	3	1<br>
+11	3	2	1<br>
+21	1	2	1<br>
+24	4	1	1<br>
 
 #### User<br>
 id	name	surname	nickname	password	email<br>
@@ -60,55 +55,64 @@ id	user_id	character_id	play_id	[rank]<br>
 4	4	3	4<br>
 5	5	2	5<br>
 
+
+
+
+
+
+
+
 ## Scenariusze testów
-### Wyświetlanie listy wydarzeń
-#### 1. Przypadek: Istnieją wydarzenia dostępne dla użytkownika
-1. Użytkownik wybiera w menu przycisk wydarzenia
-2. System wyświetla na ekranie listę dostępnych wydarzeń: od 1 do 5
+### Wyświetlanie panelu rozgrywki
+1. Użytkownik wybiera w menu przycisk dołącz do gry
+2. System wyświetla panel gracza zawierający opcje: Scan, Wyświetl ekwipunek, Wyświetl mapę lokacji, Sprawdź aktualny stan gry
 
-#### 3. Przypadek: Istnieją dostępne wydarzenia dla użytkownika pasujące do filtrów
-1. Użytkownik wybiera w menu przycisk wydarzenia
-2. System wyświetla na ekranie listę dostępnych wydarzeń
-3. Użytkownik naciska przycisk filtrowania i wyszukuje wydarzenia od 21 do 25 listopada
-4. System wyświetla listę wydarzeń spełniających kryteria filtrowania: wydarzenie 4
+### Wyświetl ekwipunek
+#### 1. Warunek: użytkownik znajduje się w panelu rozgrywki
+1. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
+2. System wyświetla ekwipunek gracza
+"
+Powerful stick of darkness | 1
+Lion Shield | 1
+"
 
-#### 4. Przypadek: Istnieją dostępne wydarzenia dla użytkownika ale nie pasujące do filtrów
-1. Użytkownik wybiera w menu przycisk wydarzenia
-2. System wyświetla na ekranie listę dostępnych wydarzeń
-3. Użytkownik naciska przycisk filtrowania i wyszukuje wydarzenia od 21 do 23
-4. System wyświetla pustą listę
+### Skanuj kod QR
+#### 1. Warunek: użytkownik znajduje się w panelu rozgrywki
+#### 1. Przypadek: kod QR otwierający drzwi
+1. Baza danych w tabeli door drzwi z id 1 mają status "closed"
+2. Użytkownik wybiera przycisk "Scan"
+3. Użytkownik skanuje kod QR qr_1
+4. System wyświetla komunikat o otwarciu drzwi, w tabeli door drzwi z id 1 mają status open
 
-#### 5. Przypadek: Istnieją dostępne wydarzenia dla użytkownika nie pasujące do obecnych kryteriów wyszukiwania, użytkownik wprowadza nowe kryteria
-1. Użytkownik wybiera w menu przycisk wydarzenia
-2. System wyświetla na ekranie listę dostępnych wydarzeń
-3. Użytkownik naciska przycisk filtrowania i wyszukuje wydarzenia od 21 do 23
-4. System wyświetla pustą listę
-5. Użytkownik naciska przycisk filtrowania i wyszukuje wydarzenia od 21 do 25
-6. System wyświetla listę wydarzeń spełniających kryteria filtrowania: wydarzenie 4
+### Skanuj kod QR
+#### 1. Warunek: użytkownik znajduje się w panelu rozgrywki
+#### 1. Przypadek: kod QR dodający jeden egzemplarz przedmiotu
+1. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
+2. System wyświetla ekwipunek gracza
+"
+Powerful stick of darkness | 1
+Lion Shield | 1
+"
+3. Użytkownik cofa się do panelu rozgrywki
+2. Użytkownik wybiera przycisk "Scan"
+3. Użytkownik skanuje kod QR qr_2
+4. System wyświetla komunikat o dodaniu przedmiotu "Dzida laserowa"
+5. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
+6. System wyświetla ekwipunek gracza w który widoczny jest nowo dodany przedmiot w ilości 1
 
-### Zapis na wydarzenie
-
-#### 2. Przypadek: Dostępne miejsca na wydarzenia; Niepowodzenie płatności (BLIK jest zmockowany aby nie działał na tę chwilę)
-1. Użytkownik wybiera w menu przycisk wydarzenia
-2. System wyświetla na ekranie listę dostępnych wydarzeń
-3. Użytkownik wybiera wydarzenie 3
-4. Użytkownik klika przycisk zapisz na wydarzenie, wybiera metodę płatności BLIK
-5. Użytkownik klika przycisk zapłać
-8. System wyświetla komunikat o niepowodzeniu płatności
-
-#### 3. Przypadek: Dostępne miejsca na wydarzenie; Powodzenie płatności
-1. Użytkownik wybiera w menu przycisk wydarzenia
-2. System wyświetla na ekranie listę dostępnych wydarzeń
-3. Użytkownik wybiera wydarzenie 3
-4. Użytkownik klika przycisk zapisz na wydarzenie, wybiera metodę płatności (inną niż BLIK)
-13. W bazie danych zostaje zarejestrowana płatność (widoczna w tabeli payment)
-5. Użytkownik klika przycisk zapłać
-8. System wyświetla komunikat o pomyślnym zakończeniu płatności
-11. Użytkownik wybiera przycisk ok
-12. System wraca do ekranu listy wydarzeń
-13. W bazie danych zostaje zarejestrowana płatność (widoczna w tabeli payment)
-
-### Dołączenie do rozgrywki
-#### 1. Przypadek: Gracz zapisany na wydarzenie; Wydarzenie się zaczyna/trwa
-1. Gracz klika przycisk dołączenia do wydarzenia
-2. System wyświetla ekran panelu gracza z danymi odpowiadającymi przykładowym danym (user 1 character 1)
+### Skanuj kod QR
+#### 1. Warunek: użytkownik znajduje się w panelu rozgrywki
+#### 1. Przypadek: kod QR dodający jeden egzemplarz przedmiotu
+1. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
+2. System wyświetla ekwipunek gracza
+"
+Powerful stick of darkness | 1
+Lion Shield | 1
+Dzida laserowa | 1
+"
+3. Użytkownik cofa się do panelu rozgrywki
+2. Użytkownik wybiera przycisk "Scan"
+3. Użytkownik skanuje kod QR qr_3
+4. System wyświetla komunikat o dodaniu przedmiotu "Ducat"
+5. Użytkownik wybiera przycisk "Wyświetl ekwipunek"
+6. System wyświetla ekwipunek gracza w który widoczny jest nowo dodany przedmiot w ilości 20
